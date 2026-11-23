@@ -29,9 +29,5 @@ function damageEnemy(enemy) {
 }
 
 
-
-
-
-
 listEnemies();
 spawnEnemy("Goblin", 50, 10);
