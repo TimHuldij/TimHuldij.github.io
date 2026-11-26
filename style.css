@@ -120,6 +120,28 @@ nav ul li{
     border-radius: 15%;
 }
 
+.ThemeSwitch button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: transparent;
+    border : 0px;
+    cursor: pointer;
+}
+
+.ThemeSwitch button:hover{
+    height: 50px;
+    width: 50px;
+}
+
+.ThemeSwitch i{
+    color: #608BE7;
+    font-size: 30px;
+}
+
+
+
+
 a:link {
    color: #608be7;
 }
