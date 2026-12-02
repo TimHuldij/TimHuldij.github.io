@@ -2,18 +2,34 @@ function toggleTheme() {
   var element = document.body;
   element.classList.toggle("light-mode");
   const themeIcon = document.querySelector("#themeSwitch i");
-  themeIcon.classList.toggle("fa-cloud-moon");
   themeIcon.classList.toggle("fa-cloud-sun");
+  themeIcon.classList.toggle("fa-cloud-moon");
+  console.log("Theme toggled");
 }   
 
-document.getElementById("themeSwitch").addEventListener("click", function(event) {
+document.querySelector("#themeSwitch").addEventListener("click", function(event) {
   toggleTheme();
-  console.log("Theme toggled");
+});
+
+document.querySelector("#intro_img")?.addEventListener("mouseenter", function(event) {
+  console.log("Mouse entered intro image");
+});
+
+document.querySelector("#mwHome")?.addEventListener("mouseenter", function(event) {
+  console.log("Mouse entered mwHome image");
+});
+
+document.querySelector("#mw2023")?.addEventListener("mouseenter", function(event) {
+  console.log("Mouse entered mw2023 image");
+});
+
+document.querySelector("#mwClicker")?.addEventListener("mouseenter", function(event) {
+  console.log("Mouse entered mwClicker image");
 });
 
 function setCookie(cname, cvalue, exdays) {
     const d = new Date();
-    d.setTime(d.getTime() + (exdays*24*60*60*30));
+    d.setTime(d.getTime() + (exdays*24*60*60*1000));
     let expires = "expires="+ d.toUTCString();
     document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
 }
@@ -38,21 +54,28 @@ function checkCookie() {
     const time = new Date().getHours();
     let username = getCookie("username");
 
-    // const cookieAccepted = window.confirm("This site uses cookies, Accept?");
-    // if (cookieAccepted) {
-    //     document.cookie = "cookieAccepted=true; path=/; max-age=" + 60 * 60 * 24 * 30;
-    // }
-    // else {
-    //     return;
-    // }
-
-
     if (!document.cookie.split('; ').find(row => row.startsWith('cookieAccepted'))) {
-      if (confirm("You need to accept cookies to use this site. Press OK to accept cookies and cancel to decline.") == true) {
+      if (confirm("This site uses cookies. Press OK to accept cookies and cancel to decline.") == true) {
         document.cookie = "cookieAccepted=true; path=/; max-age=" + 60 * 60 * 24 * 30;
+        console.log("Cookies accepted");
       }
       else {
-        alert("You declined cookies.");
+        console.log("Cookies declined");
+
+        if (time < 12) {
+            alert("Goedemorgen");
+        }
+        else if (time < 18) {
+            alert("Goedemiddag");
+        }
+        else if (time > 18) {
+            alert("Goedenavond");
+        }
+        else {
+            alert("Goedenacht");
+        }
+
+        return;
       }
     }
 
@@ -80,3 +103,4 @@ function checkCookie() {
         }
     }
 }
+

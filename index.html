@@ -7,12 +7,10 @@
         <link rel="icon" type="image/x-icon" href="images/steez.ico">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
 
-        <script src="script.js" defer></script>
-        
-        
+               
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            <!-- Google tag (gtag.js) -->
+        <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-E354M9R1G0"></script>
         <script>
         window.dataLayer = window.dataLayer || [];
@@ -20,6 +18,7 @@
         gtag('js', new Date());
         gtag('config', 'G-E354M9R1G0');
         </script>
+        <script src="script.js" defer></script>
 
     </head>
 
@@ -38,7 +37,7 @@
 
                  <div class="ThemeSwitch">
                     <button id="themeSwitch" type="button">
-                        <i class="fas fa-cloud-moon icon" aria-hidden="true"></i>
+                        <i class="fas fa-cloud-sun icon" aria-hidden="true"></i>
                     </button>
                 </div>
             </nav>
@@ -72,14 +71,14 @@
 
                     <p>Bekijk mijn <a class="normalLinkText" href="#projects">eerdere projecten</a>.</p>
                 </div>
-                <div class="intro_img">
+                <div id="intro_img">
                     <img src="images/steez.png" alt="Profile picture">
                 </div>
              </div>
 
              <div class="projectContainer" id="projects">
                     <div class="box"> 
-                       <a href="images/mwHome.png" target="_blank"><img src="images/mwHome.png" alt="Milkyway project picture">                        </a>
+                       <a href="images/mwHome.png" target="_blank"><img id="mwHome" src="images/mwHome.png" alt="Milkyway project picture">                        </a>
                         <h2>
                             Mijn Projecten
                         </h2>
@@ -89,7 +88,7 @@
                     </div>
 
                     <div class="box"> 
-                       <a href="images/milkyway2023.gif" target="_blank"><img class="gifImg" src="images/milkyway2023.gif" alt="Milkyway project 2 picture"></a>
+                       <a href="images/milkyway2023.gif" target="_blank"><img id="mw2023" class="gifImg" src="images/milkyway2023.gif" alt="Milkyway project 2 picture"></a>
                         
                         
                         <h2>
@@ -109,7 +108,7 @@
                     </div>
 
                   <div class="box"> 
-                       <a href="images/milkywayclicker2025.gif" target="_blank"><img class="gifImg" src="images/milkywayclicker2025.gif" alt="Milkyway project 3 picture"></a>
+                       <a href="images/milkywayclicker2025.gif" target="_blank"><img id="mwClicker" class="gifImg" src="images/milkywayclicker2025.gif" alt="Milkyway project 3 picture"></a>
                         <h2>
                             Milkyway Autoclicker
                         </h2>
@@ -127,7 +126,7 @@
 
 
 
-        </main>
+            </main>
         <footer>
             <div class="footerleft">
                 <a href="contact.html">
@@ -141,6 +140,6 @@
             <p class="copyright">
                 Copyright &copy; 2026 Tim Huldij
             </p>
-        </footer>
+            </footer>
     </body>
 </html>
