@@ -1,14 +1,20 @@
+const themeSwitchButtons = document.querySelectorAll(".theme-switch-button");
+
 function toggleTheme() {
   var element = document.body;
   element.classList.toggle("light-mode");
-  const themeIcon = document.querySelector("#themeSwitch i");
-  themeIcon.classList.toggle("fa-cloud-sun");
-  themeIcon.classList.toggle("fa-cloud-moon");
+  themeSwitchButtons.forEach(function(button) {
+    const themeIcon = button.querySelector("i");
+    themeIcon.classList.toggle("fa-cloud-sun");
+    themeIcon.classList.toggle("fa-cloud-moon");
+  });
   console.log("Theme toggled");
 }   
 
-document.querySelector("#themeSwitch").addEventListener("click", function(event) {
-  toggleTheme();
+themeSwitchButtons.forEach(function(button) {
+  button.addEventListener("click", function() {
+    toggleTheme();
+  });
 });
 
 document.querySelector("#intro_img")?.addEventListener("mouseenter", function(event) {

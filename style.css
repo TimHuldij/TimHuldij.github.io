@@ -291,6 +291,7 @@ th, td {
    #menu-toggle,
     .hamburger {
     display: none;
+    font-size: 24px;
     }
 
     #menu-toggle {
@@ -379,6 +380,10 @@ th, td {
 
     .ThemeSwitch {
     visibility: hidden;
+    }
+
+    .hamburger .ThemeSwitch {
+        visibility: visible;
     }
 
     form {

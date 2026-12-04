@@ -23,18 +23,33 @@
                 <div class="logo">
                 <a href="#home"><img src="images/steez.png" alt="Steez profile picture"></a>
                 </div>
+                <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <i class="fa fa-bars" aria-hidden="true"></i>
+                </button>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="index.html#projects">Projecten</a></li>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/index.html#projects">Projecten</a></li>
                     <li><a href="vaardigheden.html">Vaardigheden</a></li>
                     <li><a href="about.html">Over ons</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
 
-                <div class="ThemeSwitch">
-                    <button id="themeSwitch" type="button">
+                 <div class="ThemeSwitch">
+                     <button id="themeSwitch" class="theme-switch-button" type="button">
                         <i class="fas fa-cloud-sun icon" aria-hidden="true"></i>
                     </button>
+                </div>
+                <div class="hamburger" id="mobile-menu">
+                        <a href="/index.html">Home</a>
+                        <a href="/index.html#projects">Projecten</a>
+                        <a href="vaardigheden.html">Vaardigheden</a>
+                        <a href="about.html">Over ons</a>
+                        <a href="contact.html">Contact</a>
+                        <div class="ThemeSwitch">
+                            <button id="themeSwitchMobile" class="theme-switch-button" type="button" aria-label="Toggle theme">
+                                <i class="fas fa-cloud-sun icon" aria-hidden="true"></i>
+                            </button>
+                        </div>
                 </div>
             </nav>
         
